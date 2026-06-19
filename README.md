@@ -22,13 +22,11 @@ Laravel is a web application framework with expressive, elegant syntax. We belie
 Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
 ## Learning Laravel
-
 Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
 
 If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
 ## Laravel Sponsors
-
 We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
 
 ### Premium Partners
@@ -43,17 +41,56 @@ We would like to extend our thanks to the following sponsors for funding Laravel
 - **[Active Logic](https://activelogic.com)**
 
 ## Contributing
-
 Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
 ## Code of Conduct
-
 In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
 ## Security Vulnerabilities
-
 If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
 ## License
-
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+# About Project 
+# Admin–Employee Task Management System
+
+## 📊 Overview
+• Developed a role-based task management system to streamline task assignment, tracking, and workflow management between admin and employees in a structured environment
+• Implemented secure authentication and role-based access control (RBAC), ensuring restricted access where admins can assign/manage tasks and employees can view and update only their assigned tasks
+• Built complete CRUD functionalities integrated with a MySQL database to efficiently handle task creation, updates, status tracking, and data storage with consistency
+• Designed responsive user dashboards with session management, improving user experience, real-time task monitoring, and overall system efficiency
+
+## 🚀 Features
+- Role-based authentication (Admin & Employee)
+- Admin can assign, update, and manage tasks
+- Employees can view and update assigned tasks
+- Secure login and session management
+- User-specific dashboards
+
+## 🛠 Tech Stack
+- Backend: PHP (Laravel)
+- Database: MySQL
+- Frontend: HTML, CSS, JavaScript
+- Tools: XAMPP / VS Code
+
+## ⚙ System Modules
+### Admin
+- Manage employees
+- Assign and track tasks
+- View task status
+
+### Employee
+- View assigned tasks
+- Update task progress
+- Access personal dashboard
+
+## ▶ How to Run
+1. Clone the repository  
+2. Run `composer install`  
+3. Configure `.env` file  
+4. Run `php artisan migrate`  
+5. Run `php artisan serve`
+
+## 📌 Note
+This project demonstrates role-based access control and CRUD operations in a real-world application.
